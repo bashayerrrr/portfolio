@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projects | Bashayer Amjad</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="min-h-screen text-slate-100">
+    <canvas id="starfield" class="star-canvas"></canvas>
+    <div class="space-overlay"></div>
+
+    <header class="sticky top-0 z-40 border-b border-slate-700/40 bg-slate-950/70 backdrop-blur">
+      <nav class="mx-auto flex w-full max-w-6xl items-center justify-between px-6 py-4">
+        <a href="index.html" class="text-xl font-bold tracking-widest text-sky-300">BA</a>
+        <button id="navToggle" class="rounded-lg border border-slate-700 p-2 text-slate-200 md:hidden" aria-label="Toggle menu" aria-expanded="false">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+        <div class="hidden items-center gap-8 md:flex">
+          <a href="index.html" data-nav-link class="nav-link text-sm font-medium">Home</a>
+          <a href="about.html" data-nav-link class="nav-link text-sm font-medium">About</a>
+          <a href="projects.html" data-nav-link class="nav-link text-sm font-medium">Projects</a>
+          <a href="contact.html" data-nav-link class="nav-link text-sm font-medium">Contact</a>
+        </div>
+      </nav>
+      <div id="mobileMenu" class="hidden border-t border-slate-800/80 bg-slate-950/95 px-6 py-3 md:hidden">
+        <a href="index.html" data-nav-link class="block py-2 text-sm nav-link">Home</a>
+        <a href="about.html" data-nav-link class="block py-2 text-sm nav-link">About</a>
+        <a href="projects.html" data-nav-link class="block py-2 text-sm nav-link">Projects</a>
+        <a href="contact.html" data-nav-link class="block py-2 text-sm nav-link">Contact</a>
+      </div>
+    </header>
+
+    <main class="mx-auto w-full max-w-6xl px-6 py-14">
+      <section class="reveal">
+        <p class="text-sm uppercase tracking-[0.25em] text-sky-200/90">Engineering Work</p>
+        <h1 class="mt-2 text-4xl font-bold text-slate-50 sm:text-5xl">Projects</h1>
+      </section>
+
+      <section class="mt-8 reveal">
+        <div class="flex flex-wrap gap-3">
+          <button data-filter="all" class="filter-btn active rounded-xl border border-slate-700 bg-slate-900/70 px-4 py-2 text-sm">All</button>
+          <button data-filter="aerospace" class="filter-btn rounded-xl border border-slate-700 bg-slate-900/70 px-4 py-2 text-sm">Aerospace</button>
+          <button data-filter="software" class="filter-btn rounded-xl border border-slate-700 bg-slate-900/70 px-4 py-2 text-sm">Software</button>
+          <button data-filter="hardware" class="filter-btn rounded-xl border border-slate-700 bg-slate-900/70 px-4 py-2 text-sm">Hardware</button>
+        </div>
+      </section>
+
+      <section class="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2 reveal">
+        <article data-project-category="aerospace" class="glass-panel blue-glow rounded-2xl p-6">
+          <div class="mb-3 flex items-center justify-between">
+            <span class="category-badge rounded-full px-3 py-1 text-xs">Aerospace</span>
+            <span class="text-xs text-slate-400">Jan–Feb 2025</span>
+          </div>
+          <h2 class="text-xl font-semibold text-slate-100">TAAKRA Fixed-Wing UAV</h2>
+          <p class="mt-2 text-xs uppercase tracking-wide text-slate-400">Tags: Aerospace, Manufacturing</p>
+          <p class="mt-4 text-sm text-slate-300">
+            Designed and built a competition aircraft for aerobatics, payload flight, and dead-stick glide. Used JavaFoil for NACA
+            27012 selection, MATLAB for performance analysis, laser-cut balsa ribs, carbon fibre spars, and 3D-printed mounts.
+          </p>
+        </article>
+
+        <article data-project-category="aerospace" class="glass-panel blue-glow rounded-2xl p-6">
+          <div class="mb-3 flex items-center justify-between">
+            <span class="category-badge rounded-full px-3 py-1 text-xs">Aerospace</span>
+            <span class="text-xs text-slate-400">May 2025</span>
+          </div>
+          <h2 class="text-xl font-semibold text-slate-100">Wing Spar Preliminary Design</h2>
+          <p class="mt-2 text-xs uppercase tracking-wide text-slate-400">Tags: Aerospace, Simulation</p>
+          <p class="mt-4 text-sm text-slate-300">
+            Designed the main wing spar for a surveillance UAV, modeled aerodynamic loading, derived SFD/BMD, selected carbon fibre
+            through trade studies, and sized a box spar for stress and deflection constraints.
+          </p>
+        </article>
+
+        <article data-project-category="hardware" class="glass-panel blue-glow rounded-2xl p-6">
+          <div class="mb-3 flex items-center justify-between">
+            <span class="category-badge rounded-full px-3 py-1 text-xs">Hardware</span>
+            <span class="text-xs text-slate-400">May 2025</span>
+          </div>
+          <h2 class="text-xl font-semibold text-slate-100">2-Axis Gimbal Stabilization System</h2>
+          <p class="mt-2 text-xs uppercase tracking-wide text-slate-400">Tags: Hardware, Control Systems</p>
+          <p class="mt-4 text-sm text-slate-300">
+            Built a rover payload stabilization system. Derived servo transfer function, tuned a PID in Simulink, and implemented with
+            Arduino, MPU6050 IMU, servo actuators, and LabVIEW feedback.
+          </p>
+        </article>
+
+        <article data-project-category="software" class="glass-panel blue-glow rounded-2xl p-6">
+          <div class="mb-3 flex items-center justify-between">
+            <span class="category-badge rounded-full px-3 py-1 text-xs">Software</span>
+            <span class="text-xs text-slate-400">Jul–Aug 2025</span>
+          </div>
+          <h2 class="text-xl font-semibold text-slate-100">CFD Simulation — Airfoil &amp; Aircraft Analysis</h2>
+          <p class="mt-2 text-xs uppercase tracking-wide text-slate-400">Tags: Simulation, Software</p>
+          <p class="mt-4 text-sm text-slate-300">
+            Implemented 2D Python CFD external-flow simulation and performed full ANSYS Fluent analysis for airfoils, wings, and full
+            aircraft across angle-of-attack sweeps with meshing and result validation.
+          </p>
+        </article>
+
+        <article data-project-category="software" class="glass-panel blue-glow rounded-2xl p-6">
+          <div class="mb-3 flex items-center justify-between">
+            <span class="category-badge rounded-full px-3 py-1 text-xs">Software</span>
+            <span class="text-xs text-slate-400">Apr 2025</span>
+          </div>
+          <h2 class="text-xl font-semibold text-slate-100">Glauert Equation Solver</h2>
+          <p class="mt-2 text-xs uppercase tracking-wide text-slate-400">Tags: Software, Numerical Methods</p>
+          <p class="mt-4 text-sm text-slate-300">
+            Implemented and compared Fixed-Point Iteration and Newton-Raphson in MATLAB to solve the nonlinear Glauert inflow
+            equation for rotor inflow modeling across advance ratios.
+          </p>
+        </article>
+
+        <article data-project-category="hardware" class="glass-panel blue-glow rounded-2xl p-6">
+          <div class="mb-3 flex items-center justify-between">
+            <span class="category-badge rounded-full px-3 py-1 text-xs">Hardware</span>
+            <span class="text-xs text-slate-400">Jul–Aug 2024</span>
+          </div>
+          <h2 class="text-xl font-semibold text-slate-100">Autonomous Drone Programming</h2>
+          <p class="mt-2 text-xs uppercase tracking-wide text-slate-400">Tags: Hardware, Software</p>
+          <p class="mt-4 text-sm text-slate-300">
+            Programmed Tello drones in Python for autonomous surveillance and mapping, and integrated OAK-D Lite with Raspberry Pi for
+            real-time imaging and data processing.
+          </p>
+        </article>
+      </section>
+    </main>
+
+    <footer class="border-t border-slate-700/50 bg-slate-950/70">
+      <div class="mx-auto flex w-full max-w-6xl flex-col items-center justify-between gap-3 px-6 py-6 text-sm text-slate-400 sm:flex-row">
+        <p>&copy; 2026 Bashayer Amjad. All rights reserved.</p>
+        <p>Designed with mission-control precision.</p>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>

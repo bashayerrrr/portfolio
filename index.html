@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bashayer Amjad | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="min-h-screen text-slate-100">
+    <canvas id="starfield" class="star-canvas"></canvas>
+    <div class="space-overlay"></div>
+
+    <header class="sticky top-0 z-40 border-b border-slate-700/40 bg-slate-950/70 backdrop-blur">
+      <nav class="mx-auto flex w-full max-w-6xl items-center justify-between px-6 py-4">
+        <a href="index.html" class="text-xl font-bold tracking-widest text-sky-300">BA</a>
+        <button
+          id="navToggle"
+          class="rounded-lg border border-slate-700 p-2 text-slate-200 md:hidden"
+          aria-label="Toggle menu"
+          aria-expanded="false"
+        >
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+        <div class="hidden items-center gap-8 md:flex">
+          <a href="index.html" data-nav-link class="nav-link text-sm font-medium">Home</a>
+          <a href="about.html" data-nav-link class="nav-link text-sm font-medium">About</a>
+          <a href="projects.html" data-nav-link class="nav-link text-sm font-medium">Projects</a>
+          <a href="contact.html" data-nav-link class="nav-link text-sm font-medium">Contact</a>
+        </div>
+      </nav>
+      <div id="mobileMenu" class="hidden border-t border-slate-800/80 bg-slate-950/95 px-6 py-3 md:hidden">
+        <a href="index.html" data-nav-link class="block py-2 text-sm nav-link">Home</a>
+        <a href="about.html" data-nav-link class="block py-2 text-sm nav-link">About</a>
+        <a href="projects.html" data-nav-link class="block py-2 text-sm nav-link">Projects</a>
+        <a href="contact.html" data-nav-link class="block py-2 text-sm nav-link">Contact</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="mx-auto flex min-h-[90vh] w-full max-w-6xl flex-col justify-center px-6 py-20 reveal">
+        <p class="mb-4 text-sm uppercase tracking-[0.28em] text-sky-200/80">Mission Log</p>
+        <h1 class="hero-title text-5xl font-extrabold leading-tight text-slate-50 sm:text-6xl md:text-7xl">Bashayer Amjad</h1>
+        <p class="mt-5 text-lg text-slate-300 sm:text-xl">Aerospace Engineering Student — NUST Pakistan</p>
+        <p class="mt-4 max-w-2xl text-base text-slate-300/90 sm:text-lg">
+          Building things that fly. Thinking about things that matter.
+        </p>
+        <div class="mt-9 flex flex-col gap-4 sm:flex-row">
+          <a href="projects.html" class="btn-primary blue-glow rounded-xl px-6 py-3 text-center text-sm font-semibold tracking-wide">
+            See My Work
+          </a>
+          <a href="about.html" class="btn-secondary blue-glow rounded-xl px-6 py-3 text-center text-sm font-semibold tracking-wide">
+            About Me
+          </a>
+        </div>
+      </section>
+
+      <section class="mx-auto w-full max-w-6xl px-6 pb-16 reveal">
+        <div class="grid grid-cols-1 gap-5 md:grid-cols-3">
+          <article class="glass-panel blue-glow rounded-2xl p-6">
+            <p class="text-sm uppercase tracking-wider text-slate-300">Academic Standing</p>
+            <p class="mt-3 text-3xl font-bold text-sky-200">CGPA 3.55</p>
+          </article>
+          <article class="glass-panel blue-glow rounded-2xl p-6">
+            <p class="text-sm uppercase tracking-wider text-slate-300">Competition Result</p>
+            <p class="mt-3 text-3xl font-bold text-sky-200">1st Place NERC 2024</p>
+          </article>
+          <article class="glass-panel blue-glow rounded-2xl p-6">
+            <p class="text-sm uppercase tracking-wider text-slate-300">Industry Exposure</p>
+            <p class="mt-3 text-3xl font-bold text-sky-200">2 Engineering Internships</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="mx-auto w-full max-w-6xl px-6 pb-24 reveal">
+        <div class="section-shell blue-glow rounded-3xl p-8 sm:p-10">
+          <p class="text-sm uppercase tracking-[0.2em] text-sky-200/90">Featured Project</p>
+          <h2 class="mt-3 text-3xl font-bold text-slate-100 sm:text-4xl">TAAKRA Fixed-Wing UAV</h2>
+          <p class="mt-4 max-w-3xl text-slate-300">
+            Designed and manufactured a competition-ready UAV for aerobatics, payload delivery, and dead-stick glide missions.
+            From NACA 27012 airfoil selection in JavaFoil to MATLAB performance modeling, carbon fiber spar integration, and
+            3D-printed structural mounts, this project merged flight science with practical build execution.
+          </p>
+          <a
+            href="projects.html"
+            class="btn-primary blue-glow mt-8 inline-block rounded-xl px-6 py-3 text-sm font-semibold tracking-wide"
+          >
+            View All Projects
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-slate-700/50 bg-slate-950/70">
+      <div class="mx-auto flex w-full max-w-6xl flex-col items-center justify-between gap-3 px-6 py-6 text-sm text-slate-400 sm:flex-row">
+        <p>&copy; 2026 Bashayer Amjad. All rights reserved.</p>
+        <p>Designed with mission-control precision.</p>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
